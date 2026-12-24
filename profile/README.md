@@ -1,0 +1,48 @@
+<p align="center">
+  <a href="https://somosrodada.github.io"><img src="img/cabecera.png" alt="Rodada: rutas en grupo, en moto o en coche" width="100%"></a>
+</p>
+
+<p align="center">
+  Elige una ruta, pasa el enlace y salid juntos. Funciona en el navegador, sin instalar nada.
+</p>
+
+<p align="center">
+  <a href="https://somosrodada.github.io"><img src="img/abrir.png" alt="Abrir Rodada" height="52"></a>
+</p>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="img/elige.png" alt="">
+      <h3>Elige ruta</h3>
+      Más de 80 rutas clásicas por España, revisadas una a una. O importa tu GPX.
+    </td>
+    <td width="33%" valign="top">
+      <img src="img/comparte.png" alt="">
+      <h3>Pasa el enlace</h3>
+      Queda en un sitio y a una hora. Quien lo abra puede unirse, también sin cuenta.
+    </td>
+    <td width="33%" valign="top">
+      <img src="img/rueda.png" alt="">
+      <h3>Salid juntos</h3>
+      Las indicaciones, las paradas y cada persona en el mismo mapa.
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="img/en-marcha.jpg" alt="Pantalla de una rodada en marcha: siguiente giro, el grupo en el mapa y dos botones grandes, para la voz y para avisar" width="100%">
+  <br><sub>En marcha, en vertical y en horizontal. La voz está por llegar.</sub>
+</p>
+
+### Qué viene después
+
+- **Voz con el micro abierto**, para hablar con el grupo sin tocar nada.
+- **App de Android**, y después la de iOS, que siguen con la pantalla apagada.
+- **Discord**: quien se queda en casa habla con el grupo desde un canal de voz.
+
+### Lo que no hace
+
+No graba la voz y no premia correr: sin velocidades máximas, tiempos ni clasificaciones. Tu ubicación solo se comparte durante la rodada, si tú quieres, y al terminar se borra. Está todo en la [página de privacidad](https://somosrodada.github.io/privacidad).
+
+<sub>Mapas © OpenMapTiles y © colaboradores de OpenStreetMap · ¿Una duda o un fallo? <a href="mailto:somos.rodada@gmail.com">somos.rodada@gmail.com</a></sub>
