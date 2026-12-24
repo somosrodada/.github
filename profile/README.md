@@ -8,6 +8,8 @@
 
 <p align="center">
   <a href="https://somosrodada.github.io"><img src="img/abrir.png" alt="Abrir Rodada" height="52"></a>
+  <a href="#qué-viene-después"><img src="img/android.png" alt="App de Android: próximamente" height="52"></a>
+  <a href="#qué-viene-después"><img src="img/iphone.png" alt="App de iPhone: próximamente" height="52"></a>
 </p>
 
 <table>
@@ -38,7 +40,7 @@
 ### Qué viene después
 
 - **Voz con el micro abierto**, para hablar con el grupo sin tocar nada.
-- **App de Android**, y después la de iOS, que siguen con la pantalla apagada.
+- **App de Android**, y después la de iPhone, que siguen con la pantalla apagada.
 - **Discord**: quien se queda en casa habla con el grupo desde un canal de voz.
 
 ### Lo que no hace
