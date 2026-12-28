@@ -47,4 +47,4 @@
 
 No graba la voz y no premia correr: sin velocidades máximas, tiempos ni clasificaciones. Tu ubicación solo se comparte durante la rodada, si tú quieres, y al terminar se borra. Está todo en la [página de privacidad](https://somosrodada.github.io/privacidad).
 
-<sub>Mapas © OpenMapTiles y © colaboradores de OpenStreetMap · ¿Una duda o un fallo? <a href="mailto:somos.rodada@gmail.com">somos.rodada@gmail.com</a></sub>
+<sub>Mapas © OpenMapTiles y © colaboradores de OpenStreetMap · ¿Una duda o un fallo? <a href="https://somosrodada.github.io/contacto">Escríbenos</a></sub>
