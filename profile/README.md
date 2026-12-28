@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://somosrodada.github.io"><img src="img/cabecera.png" alt="Rodada: rutas en grupo, en moto o en coche" width="100%"></a>
+  <a href="https://somosrodada.github.io"><img src="img/cabecera.png" alt="EnRodada: rutas en grupo, en moto o en coche" width="100%"></a>
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://somosrodada.github.io"><img src="img/abrir.png" alt="Abrir Rodada" height="52"></a>
+  <a href="https://somosrodada.github.io"><img src="img/abrir.png" alt="Abrir EnRodada" height="52"></a>
   <a href="https://somosrodada.github.io/app"><img src="img/android.png" alt="Descargar la app de Android" height="52"></a>
   <a href="#qué-viene-después"><img src="img/iphone.png" alt="App de iPhone: próximamente" height="52"></a>
 </p>
