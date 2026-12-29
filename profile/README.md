@@ -1,50 +1,21 @@
-<p align="center">
-  <a href="https://somosrodada.github.io"><img src="img/cabecera.png" alt="EnRodada: rutas en grupo, en moto o en coche" width="100%"></a>
-</p>
+<a href="https://somosrodada.github.io"><img src="img/cabecera.png" alt="EnRodada: rutas en grupo, en moto o en coche" width="100%"></a>
 
-<p align="center">
-  Elige una ruta, pasa el enlace y salid juntos. Funciona en el navegador, sin instalar nada, y también en la app de Android.
-</p>
+Elige una de las más de 80 rutas clásicas de España, dibuja la tuya sobre el mapa o importa un GPX. Di dónde quedáis y a qué hora, y pasa el enlace: para unirse basta con abrirlo y poner un nombre.
 
-<p align="center">
-  <a href="https://somosrodada.github.io"><img src="img/abrir.png" alt="Abrir EnRodada" height="52"></a>
-  <a href="https://somosrodada.github.io/app"><img src="img/android.png" alt="Descargar la app de Android" height="52"></a>
-  <a href="#qué-viene-después"><img src="img/iphone.png" alt="App de iPhone: próximamente" height="52"></a>
-</p>
+El día de la salida, cada persona lleva en el móvil las indicaciones, las paradas y dónde va el resto del grupo. Funciona en el navegador, sin instalar nada, y también en la app de Android.
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <img src="img/elige.png" alt="">
-      <h3>Elige ruta</h3>
-      Más de 80 rutas clásicas por España, revisadas una a una. O importa tu GPX.
-    </td>
-    <td width="33%" valign="top">
-      <img src="img/comparte.png" alt="">
-      <h3>Pasa el enlace</h3>
-      Queda en un sitio y a una hora. Quien lo abra puede unirse, también sin cuenta.
-    </td>
-    <td width="33%" valign="top">
-      <img src="img/rueda.png" alt="">
-      <h3>Salid juntos</h3>
-      Las indicaciones, las paradas y cada persona en el mismo mapa.
-    </td>
-  </tr>
-</table>
+<a href="https://somosrodada.github.io"><img src="img/abrir.png" alt="Abrir EnRodada" height="62"></a> <a href="https://somosrodada.github.io/app"><img src="img/android.png" alt="Descargar la app de Android" height="62"></a>
 
-<p align="center">
-  <img src="img/en-marcha.jpg" alt="Pantalla de una rodada en marcha: siguiente giro, el grupo en el mapa y dos botones grandes, para la voz y para avisar" width="100%">
-  <br><sub>En marcha, en vertical y en horizontal. La voz está por llegar.</sub>
-</p>
+<img src="img/en-marcha.jpg" alt="Pantalla de una rodada en marcha: el siguiente giro, el grupo en el mapa y dos botones grandes, para el micro y para avisar" width="100%">
 
-### Qué viene después
+### Qué falta
 
-- **Voz con el micro abierto**, para hablar con el grupo sin tocar nada.
-- **App de iPhone**. Mientras tanto, la web [se puede instalar](https://somosrodada.github.io/app) y se abre como si lo fuera.
-- **Discord**: quien se queda en casa habla con el grupo desde un canal de voz.
+La voz sale en la imagen, pero todavía no está encendida. Se hablará con el micro abierto, sin tocar nada, y quien se quede en casa podrá unirse desde un canal de Discord.
 
-### Lo que no hace
+Tampoco hay app de iPhone. Hasta entonces, [la web se puede instalar](https://somosrodada.github.io/app) y se abre como si lo fuera.
 
-No graba la voz y no premia correr: sin velocidades máximas, tiempos ni clasificaciones. Tu ubicación solo se comparte durante la rodada, si tú quieres, y al terminar se borra. Está todo en la [página de privacidad](https://somosrodada.github.io/privacidad).
+### Tu ubicación
 
-<sub>Mapas © OpenMapTiles y © colaboradores de OpenStreetMap · ¿Una duda o un fallo? <a href="https://somosrodada.github.io/contacto">Escríbenos</a></sub>
+Solo se comparte durante la rodada, si tú quieres, y al terminar se borra. EnRodada no enseña velocidades máximas, tiempos ni clasificaciones: no premia correr. Está todo en la [página de privacidad](https://somosrodada.github.io/privacidad).
+
+<sub>Los mapas son de © OpenMapTiles y © colaboradores de OpenStreetMap. Si algo falla o tienes una duda, <a href="https://somosrodada.github.io/contacto">escríbenos</a>.</sub>
